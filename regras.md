@@ -63,7 +63,7 @@ Regras:
 
 1. Home — apresentação + posicionamento.
 2. Sobre mim — história extraída do texto do próprio Antonio, sem nada inventado.
-3. Projetos — **só RocketLab e antonioRun**; os outros 4 cartões continuam "EM BREVE" (decisão de 06/12/2026).
+3. Projetos — **só RocketLab e antonioRun**; os outros 4 cartões continuam "EM BREVE" (decisão de 06/12/2026; cartões criados na Fase 3).
 4. Habilidades — HTML, CSS, JS, React, Git, GitHub (atualizar na Fase 5, com Python e TypeScript).
 5. Contato / rodapé — e-mail, WhatsApp e LinkedIn atuais, sem alterar.
 

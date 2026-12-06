@@ -89,6 +89,71 @@ button:hover {
   justify-content: center;
 }
 
+/* Cartões de projeto real (Fase 3) */
+.pro-projeto {
+  height: auto;
+  min-height: 24rem;
+  align-items: stretch;
+  text-align: left;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.pro-projeto:hover {
+  letter-spacing: normal;
+  transform: translateY(-0.4rem);
+  border-color: var(--primary);
+}
+
+.pro-projeto .pro-conteudo {
+  background-color: transparent;
+  width: auto;
+  text-align: left;
+  padding: 2.4rem;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.pro-projeto .pro-conteudo h3 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 2.2rem;
+  color: var(--white);
+}
+
+.pro-projeto .pro-conteudo p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.pro-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  list-style: none;
+}
+
+.pro-tags li {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.3rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 62px;
+  color: var(--white);
+}
+
+.pro-projeto .pro-conteudo a {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--hover);
+  text-align: left;
+}
+
 @media (max-width: 1200px) {
   .projetos {
     text-align: center;
