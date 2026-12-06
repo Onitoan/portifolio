@@ -52,12 +52,13 @@ Regras:
 - Sombras sutis apenas; nada de sombra pesada ou brilho exagerado.
 - Menu fixo com `backdrop-filter: blur(10px)` e borda inferior sutil — manter.
 
-## Movimento
+## Movimento (implementado na Fase 4)
 
-- Manter o que já existe: ScrollReveal (`scroll.js`) e o efeito de digitação.
-- Somar Anime.js apenas em movimentos sutis (entrada do hero, hover dos cartões).
-- Durações curtas (200–400ms), sem animação que atrapalhe a leitura.
-- Respeitar `prefers-reduced-motion`.
+- ScrollReveal (`scroll.js`) continua para as seções, o desenho, Sobre mim, Projetos, Habilidades e rodapé.
+- Anime.js 3.2.2 via CDN, em `assets/js/motion.js`: entrada do hero em sequência (fade + subida de 12px, 500–600ms), micro-interação de escala nos botões do hero e destaque das caixas de Habilidades com teclado (focus).
+- O efeito de digitação do nome no hero continua (`writing.js`).
+- O ScrollReveal do hero foi removido para não brigar com o Anime.js no mesmo elemento.
+- Respeitar `prefers-reduced-motion`: o `motion.js` não anima nada nesse caso, e o CSS reduz durações para 0.01ms.
 
 ## Seções (estrutura atual — manter)
 

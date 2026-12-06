@@ -22,19 +22,25 @@ new Date(2021, 11, 1).getTime() // 7
 ]
 const dataHoje = new Date().getTime()
 
+function mostrarDescricao(index) {
+  let tempo = 'mês'
+  let tempoDeExperiencia = Math.round(
+    (dataHoje - dataInicio[index]) / (1000 * 60 * 60 * 24 * 30)
+  )
+  if (tempoDeExperiencia > 1) tempo = 'meses'
+  descricao.innerHTML = `<p>${sobreSkill[index]} </p>`
+}
+
+function esconderDescricao() {
+  descricao.innerHTML =
+    ' Passe o mouse por cima de alguma habilidade para ler a descrição'
+}
+
 skills.forEach((elemento, index) => {
-  let index1 = index
-  let elemento1 = elemento
-  elemento.addEventListener('mouseover', evento => {
-    let tempo = 'mês'
-    let tempoDeExperiencia = Math.round(
-      (dataHoje - dataInicio[index1]) / (1000 * 60 * 60 * 24 * 30)
-    )
-    if (tempoDeExperiencia > 1) tempo = 'meses'
-    descricao.innerHTML = `<p>${sobreSkill[index1]} </p>`
-  })
-  elemento.addEventListener('mouseout', (evento, elemento) => {
-    descricao.innerHTML =
-      ' Passe o mouse por cima de alguma habilidade para ler a descrição'
-  })
+  elemento.addEventListener('mouseover', () => mostrarDescricao(index))
+  elemento.addEventListener('mouseout', esconderDescricao)
+  // Acessibilidade (Fase 4): a descrição também aparece com teclado (focus),
+  // já que as caixas agora têm tabindex e aria-label no index.html.
+  elemento.addEventListener('focus', () => mostrarDescricao(index))
+  elemento.addEventListener('blur', esconderDescricao)
 })
