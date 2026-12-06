@@ -8,11 +8,16 @@
     --bgDark: rgba(0, 0, 0, 0.527);
     --bgLight: rgba(196, 196, 196, 0.11);
     --hover: rgb(127, 205, 230);
+    --surface: rgb(20, 20, 20);
+    --muted: rgba(250, 250, 250, 0.72);
+    --font-titulo: 'Outfit', sans-serif;
+    --font-texto: 'Inter', sans-serif;
 }
 
 /* criando barra de navegação */
 body {
-    background-color: var(--primary);
+    background-color: var(--secondary);
+    font-family: var(--font-texto);
 }
 
 ul {
@@ -31,7 +36,10 @@ a {
     text-decoration: none;
     display: block;
     color: var(--white);
+    font-family: var(--font-titulo);
+    font-weight: 600;
     font-size: 1.52061rem;
+    letter-spacing: 0.02em;
     transition: ease-in-out 0.3s;
 }
 
@@ -73,9 +81,8 @@ img {
 
 /* criando início */
 #inicio {
-    background-color: var(--secondary);
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 68.5% 90%, 0 100%);
-    height: 100vh;
+    background: radial-gradient(60rem 40rem at 85% 20%, rgba(65, 105, 225, 0.22), transparent 60%), var(--secondary);
+    min-height: 100vh;
     display: flex;
     align-items: center;
 }
@@ -97,17 +104,47 @@ img {
 }
 
 .descricao {
-    font-size: 2.5rem;
+    font-size: 2.4rem;
+    line-height: 1.4;
     grid-area: descricao;
 }
 
 .meu-nome {
-    font-size: 5rem;;
+    font-family: var(--font-titulo);
+    font-weight: 800;
+    font-size: 5.6rem;
+    letter-spacing: -0.02em;
+}
+
+.hero-frase {
+    font-size: 2rem;
+    line-height: 1.5;
+    color: var(--muted);
+    margin-top: 2rem;
+    max-width: 60rem;
+}
+
+.hero-tag {
+    font-family: var(--font-titulo);
+    font-weight: 700;
+    font-size: 1.6rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--hover);
+    margin-top: 2.4rem;
+}
+
+.hero-acoes {
+    display: flex;
+    gap: 1.6rem;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 3rem;
 }
 
 .linkedin {
-    width: 47.9rem;
-    height: 8.5rem;
+    min-width: 22rem;
+    height: 5.6rem;
     background-color: var(--primary);
     display: flex;
     justify-content: center;
@@ -117,11 +154,11 @@ img {
 
 .linkedin a {
     width: 100%;
-    padding: 2.5rem 0;
+    padding: 1.2rem 2.4rem;
 }
 
 .link {
-    font-size:2.5rem;
+    font-size:2rem;
     width:50%;
     text-align: center;
     padding: 1.2rem 0 ;
@@ -131,6 +168,18 @@ img {
 .link:hover {
     letter-spacing: 0.5rem;
     color: var(--white);
+}
+
+.cta-secundario {
+    border: 1px solid var(--border);
+    border-radius: 62px;
+    padding: 1.4rem 2.4rem;
+    font-size: 1.8rem;
+}
+
+.cta-secundario:hover {
+    border-color: var(--hover);
+    color: var(--hover);
 }
 
 .desenho {
@@ -179,7 +228,6 @@ img {
     #inicio{
         background: var(--secondary);
         height: auto;
-        clip-path: none;
     }
 
     .ajustador {
@@ -201,8 +249,16 @@ img {
         text-align: center;
     }
 
+    .hero-frase {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-acoes {
+        justify-content: center;
+    }
+
     .linkedin {
-        width: 47.9rem;
         margin-top: 1.5rem;
     }
 
@@ -250,7 +306,11 @@ img {
     }
 
     .meu-nome {
-        font-size: 3rem;
+        font-size: 3.4rem;
+    }
+
+    .hero-frase {
+        font-size: 1.8rem;
     }
 
     .esquerda, .direita {
@@ -346,3 +406,19 @@ img {
     }
 
 }
+
+/* Acessibilidade (Fase 4) */
+:focus-visible {
+    outline: 2px solid var(--hover);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
