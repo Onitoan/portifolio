@@ -65,10 +65,10 @@ Regras:
 1. Home — apresentação + posicionamento.
 2. Sobre mim — história extraída do texto do próprio Antonio, sem nada inventado.
 3. Projetos — **só RocketLab e antonioRun**; os outros 4 cartões continuam "EM BREVE" (decisão de 06/12/2026; cartões criados na Fase 3).
-4. Habilidades — HTML, CSS, JS, React, Git, GitHub (atualizar na Fase 5, com Python e TypeScript).
+4. Habilidades — HTML, CSS, JS, React, Git, GitHub, mais Python (Fase 5) e a linha de ferramentas: Excel avançado e VBA, IA e Cursor, BI, dashboards e Microsoft 365.
 5. Contato / rodapé — e-mail, WhatsApp e LinkedIn atuais, sem alterar.
 
-A seção "Experiência" está no direcionamento do Antonio como estrutura possível — decidir na Fase 5, não nesta fase.
+Experiência (Fase 5): seção nova com Michelin, empresa do segmento de locação (BI) e Guaracamp — Analista Comercial Pleno (atual). Sem datas, porque o texto do Antonio não as informa.
 
 ## O que NÃO copiar
 

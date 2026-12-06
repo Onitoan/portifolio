@@ -7,6 +7,7 @@ const sobreSkill = [
   '<p>ReactJS</p> <br> <p>O React é uma biblioteca JavaScript de código aberto com foco em criar interfaces de usuário em páginas web.</p> <br>',
   '<p>Git</p> <br> <p>É um sistema de controle de versões distribuído, usado principalmente no desenvolvimento de software.</p> <br>',
   '<p>Github</p> <br> <p>É uma plataforma de hospedagem de código-fonte e arquivos com controle de versão usando o Git. </p> <br>',
+  '<p>Python</p> <br> <p>Linguagem usada em automações, dados e desenvolvimento de soluções.</p> <br>',
 ]
 
 

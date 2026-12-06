@@ -48,7 +48,7 @@
 
 .conteiner-descricao {
     color: var(--white);
-    font-family: 'Quando', serif;
+    font-family: 'Inter', sans-serif;
     font-size: 2rem;
     max-width: 40%;
 }
@@ -127,4 +127,28 @@
 
 #fundo {
     fill: red;
+}
+
+/* Fase 5: Python usa selo de texto, sem ícone; e linha de ferramentas extras */
+.skill-text {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: 3.2rem;
+    color: var(--white);
+    transition: ease-in-out 0.3s;
+}
+
+.skill-box:hover .skill-text {
+    opacity: 0;
+}
+
+.skills-extras {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.7rem;
+    line-height: 1.6;
+    color: var(--white);
+    max-width: 70rem;
+    margin: 0 auto;
+    text-align: center;
+    padding-bottom: 7rem;
 }
