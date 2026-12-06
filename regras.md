@@ -1,6 +1,6 @@
 # Regras — Portfólio Antonio Inácio
 
-> Fase 1 do plano de melhoria (branch `melhoria-awwwards`).
+> Fase 1 e Fase 2 do plano de melhoria (branch `melhoria-awwwards`).
 > Base: kit equivalente do reel de Daniel Ridieri + direção definida por Antonio em 06/12/2026.
 > Nada aqui é a lista exata dos 22 links — ela segue trancada atrás de cadastro em ridieri.si/site.
 
@@ -13,25 +13,27 @@
 
 ## Cores (extraídas do CSS atual — `assets/css/navigation.css`)
 
-| Papel | Valor atual | Uso |
+| Papel | Valor | Uso |
 |---|---|---|
 | Primária / acento | `rgb(65, 105, 225)` — `#4169E1` | Botões principais, destaques |
 | Fundo escuro | `rgb(12, 12, 12)` — `#0C0C0C` | Fundo das seções escuras, hero |
+| Superfície | `rgb(20, 20, 20)` — `#141414` | Fundos de cartões |
 | Texto | `rgb(250, 250, 250)` — `#FAFAFA` | Texto principal |
+| Texto secundário | `rgba(250, 250, 250, 0.72)` | Frases e descrições |
 | Hover / acento claro | `rgb(127, 205, 230)` — `#7FCDE6` | Hover de links e botões |
 | Borda sutil | `rgba(255, 255, 255, 0.452)` | Divisórias, borda do menu |
-| Superfície | `rgba(196, 196, 196, 0.11)` | Fundos de cartões e do menu (com blur) |
+| Superfície translúcida | `rgba(196, 196, 196, 0.11)` | Fundos de cartões e do menu (com blur) |
 
 Regras:
 - Manter o fundo escuro como base; a cor primária azul continua sendo o acento.
 - Contraste mínimo legível em texto sobre fundo escuro; nada de texto cinza claro demais.
 - Não introduzir uma paleta nova sem revisar este arquivo primeiro.
 
-## Tipografia
+## Tipografia (decidido na Fase 2)
 
-- **Atual (a mudar):** os `h2` usam a fonte Press Start 2P, fonte arcade/retro — conflita com o estilo sofisticado e minimalista definido por Antonio.
-- **Direção:** tipografia moderna, sem serifa, com hierarquia clara — título grande no hero, títulos de seção menores e legíveis, texto corrido confortável.
-- **Proposta a confirmar na revisão da Fase 1:** uma família moderna para títulos e outra (ou a mesma, com pesos diferentes) para texto — sem misturar mais de duas famílias.
+- **Títulos:** Outfit, pesos 600–800. Substitui a fonte Press Start 2P, arcade/retro, que conflitava com o estilo sofisticado e minimalista.
+- **Texto:** Inter, pesos 400–600. Substitui a fonte Quando, serifada, que era a base global do site.
+- No máximo duas famílias. Nome no hero: Outfit 800.
 - Manter o efeito de digitação do nome no hero; ele já existe (`writing.js`).
 
 ## Espaçamento e layout
@@ -40,11 +42,12 @@ Regras:
 - Seções com respiro generoso (o "Sobre mim" atual usa `14.4rem` de padding vertical — manter a ordem de grandeza, sem apertar).
 - Largura máxima do conteúdo: `100rem` (`.centralizador` atual). Manter.
 - Grid de projetos: cartões de `31rem` de largura, gap de ~`3rem`, centralizados.
+- Hero: sem o recorte diagonal (`clip-path`) antigo; fundo escuro com brilho radial sutil em azul. Altura mínima de 100vh no desktop.
 - Responsivo primeiro para celular: o menu mobile atual já usa hambúrguer e o hero empilha em telas menores — preservar esse comportamento.
 
 ## Raio, sombras e superfícies
 
-- Botão principal: pill (`border-radius: 62px`, como o botão do LinkedIn atual).
+- Botão principal: pill (`border-radius: 62px`, como o botão do LinkedIn atual). Botões secundários: pill com borda sutil, fundo transparente.
 - Cartões de projeto: raio grande e suave (`2rem` atual).
 - Sombras sutis apenas; nada de sombra pesada ou brilho exagerado.
 - Menu fixo com `backdrop-filter: blur(10px)` e borda inferior sutil — manter.
