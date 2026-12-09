@@ -2,7 +2,7 @@
 <html lang="pt-BR" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Antonio Inácio — BI, automação e IA aplicada a negócios</title>
   <meta name="description" content="Portfólio de Antonio Inácio: engenheiro de produção em Business Intelligence, automação de processos e IA aplicada a negócios. Stay Simple.">
   <meta name="theme-color" content="#F5F7FF">
@@ -16,6 +16,7 @@
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="progress" aria-hidden="true"><span></span></div>
 
 <header class="top">
   <div class="w top__in">
@@ -34,7 +35,7 @@
 
 <main id="conteudo">
   <section id="inicio" class="w hero">
-    <div>
+    <div class="hero__txt">
       <div class="mono">// olá, mundo. eu sou o Antonio</div>
       <h1>Transformo dados em decisão e planilha em <span class="hl">sistema</span>.</h1>
       <p class="hero__lead">Engenheiro de Produção com habilidades em Business Intelligence, automação de processos e IA aplicada a negócios. Gosto de construir algo que realmente faça diferença no dia a dia das pessoas e das empresas.</p>
@@ -42,11 +43,20 @@
         <a class="btn btn--blue" href="#projetos">Ver projetos →</a>
         <a class="btn" href="#contato">Falar comigo</a>
       </div>
-      <div class="term" aria-hidden="true">&gt; stay_simple --build<span class="cur">_</span></div>
+      <div class="term" aria-hidden="true">&gt; <span id="typed" data-text="stay_simple --build">stay_simple --build</span><span class="cur">_</span></div>
     </div>
     <div class="hero__art">
       <div class="hero__blob"></div>
-      <img class="hero__photo" src="assets/img/antonio-banco.jpg" alt="Antonio sentado em um banco, sorrindo" width="720" height="960" fetchpriority="high">
+      <div class="hero__arch">
+        <img src="assets/img/antonio-banco.jpg" alt="Antonio sentado em um banco, sorrindo" width="720" height="960" fetchpriority="high">
+      </div>
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 120 120" focusable="false">
+          <defs><path id="sealp" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"/></defs>
+          <text><textPath href="#sealp" textLength="258" lengthAdjust="spacing">ENGENHARIA • NEGÓCIOS • TECNOLOGIA •</textPath></text>
+        </svg>
+        <span class="seal__core">✦</span>
+      </div>
       <span class="chip chip--1">Python</span>
       <span class="chip chip--pink chip--2">IA aplicada</span>
       <span class="chip chip--white chip--3">BI</span>
@@ -54,10 +64,18 @@
     </div>
   </section>
 
-  <div class="mq-wrap" aria-hidden="true">
-    <div class="mq">
-      <span>BUSINESS INTELLIGENCE ✦ AUTOMAÇÃO ✦ IA APLICADA ✦ ENGENHARIA DE PROCESSOS ✦ INTELIGÊNCIA COMERCIAL ✦ </span>
-      <span>BUSINESS INTELLIGENCE ✦ AUTOMAÇÃO ✦ IA APLICADA ✦ ENGENHARIA DE PROCESSOS ✦ INTELIGÊNCIA COMERCIAL ✦ </span>
+  <div class="mq-stage" aria-hidden="true">
+    <div class="mq-wrap mq-wrap--a">
+      <div class="mq">
+        <span>BUSINESS INTELLIGENCE ✦ AUTOMAÇÃO ✦ IA APLICADA ✦ ENGENHARIA DE PROCESSOS ✦ INTELIGÊNCIA COMERCIAL ✦ </span>
+        <span>BUSINESS INTELLIGENCE ✦ AUTOMAÇÃO ✦ IA APLICADA ✦ ENGENHARIA DE PROCESSOS ✦ INTELIGÊNCIA COMERCIAL ✦ </span>
+      </div>
+    </div>
+    <div class="mq-wrap mq-wrap--b">
+      <div class="mq mq--rev">
+        <span>PYTHON ✦ SQL ✦ EXCEL ✦ VBA ✦ DASHBOARDS ✦ JAVASCRIPT ✦ GIT ✦ STAY SIMPLE ✦ </span>
+        <span>PYTHON ✦ SQL ✦ EXCEL ✦ VBA ✦ DASHBOARDS ✦ JAVASCRIPT ✦ GIT ✦ STAY SIMPLE ✦ </span>
+      </div>
     </div>
   </div>
 
@@ -67,7 +85,7 @@
       <div class="mono">01 / sobre</div>
       <h2 class="sec-title">Engenharia, negócios e tecnologia na mesma mesa.</h2>
       <p class="lead">Sou engenheiro de produção e trabalho com inteligência comercial na Guaracamp. Minha mania é achar o gargalo, entender o número por trás dele e, quando dá, automatizar. Fiz MBA em Neurociência do Consumo e Marketing, porque não adianta só conhecer máquinas, precisamos conhecer a mente das pessoas. E, no caminho, aprendi a programar com a ajuda de IA.</p>
-      <div class="trio">
+      <div class="trio snap snap--trio">
         <div class="card"><h3>Engenharia</h3><p>Processos e gargalos.</p></div>
         <div class="card"><h3>Negócios</h3><p>Operação e indicadores.</p></div>
         <div class="card"><h3>Tecnologia</h3><p>Dados, IA e sistemas.</p></div>
@@ -79,7 +97,7 @@
     <div class="w">
       <div class="mono">02 / projetos</div>
       <h2 class="sec-title">Coisas que eu construí (e estou construindo).</h2>
-      <div class="grid3">
+      <div class="grid3 snap">
         <article class="card proj rv">
           <div class="mono">Guaracamp</div>
           <h3>O sistema que aposentou as planilhas</h3>
@@ -135,8 +153,8 @@
   <section id="trajetoria" class="w sec" style="padding-top:0">
     <div class="mono">04 / trajetória</div>
     <h2 class="sec-title">Fases já concluídas.</h2>
-    <div class="timeline">
-      <div class="card card--flat tl rv"><span class="mono">mai/2023 → hoje</span><div><h3>Analista Comercial, Guaracamp</h3><p>Pleno desde out/2024. Indicadores, sell-out, gestão de clientes e vendedores, automação e participação na primeira operação de exportação da empresa.</p></div></div>
+    <div class="timeline rv">
+      <div class="card card--flat tl tl--now rv"><span class="mono">mai/2023 → hoje</span><div><h3>Analista Comercial, Guaracamp</h3><p>Pleno desde out/2024. Indicadores, sell-out, gestão de clientes e vendedores, automação e participação na primeira operação de exportação da empresa.</p></div></div>
       <div class="card card--flat tl rv"><span class="mono">jan/2022 → mai/2023</span><div><h3>Analista de BI, Locadora Grillo Ribeiro</h3><p>Primeira imersão em dados e dashboards.</p></div></div>
       <div class="card card--flat tl rv"><span class="mono">formação</span><div><h3>Eng. de Produção · MBA PUC-RS · Full Stack Rocketseat</h3><p>Candido Mendes (2017), MBA em Neurociência do Consumo e Marketing (2026) e curso de JavaScript e HTML5.</p></div></div>
     </div>
@@ -147,7 +165,12 @@
       <div class="mono">05 / fase bônus</div>
       <h2 class="sec-title">Fora do expediente também tem personalidade.</h2>
       <div class="bonus__grid">
-        <img class="bonus__photo rv" src="assets/img/antonio-boia.jpg" alt="Antonio em uma boia de unicórnio na piscina, com o polegar para cima" width="640" height="640" loading="lazy">
+        <figure class="bonus__fig rv">
+          <img class="bonus__photo" src="assets/img/antonio-boia.jpg" alt="Antonio em uma boia de unicórnio na piscina, com o polegar para cima" width="640" height="640" loading="lazy">
+          <span class="levelup" aria-hidden="true">LEVEL UP</span>
+          <span class="spark spark--1" aria-hidden="true">✦</span>
+          <span class="spark spark--2" aria-hidden="true">✦</span>
+        </figure>
         <div class="bonus__cards">
           <div class="card card--ink rv"><h3>Piloto de drone</h3><p>As piores filmagens com as melhores ideias, postarei um dia (ou não).</p></div>
           <div class="card card--ink rv"><h3>Brutos Race</h3><p>Mais de 20km e 200 obstáculos acumulados, as 3 etapas concluídas com sucesso e muita cãimbra.</p></div>
