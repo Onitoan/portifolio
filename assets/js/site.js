@@ -55,7 +55,7 @@
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('is-in'); obs.unobserve(en.target); }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.02, rootMargin: '0px 0px -24px 0px' });
     document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
   } else {
     document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('is-in'); });
