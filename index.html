@@ -1,373 +1,178 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="https://unpkg.com/scrollreveal"></script>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antonio Inácio — BI, automação e IA aplicada a negócios</title>
+  <meta name="description" content="Portfólio de Antonio Inácio: engenheiro de produção em Business Intelligence, automação de processos e IA aplicada a negócios. Stay Simple.">
+  <meta name="theme-color" content="#F5F7FF">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Antonio Inácio — Transformo dados em decisão e planilha em sistema">
+  <meta property="og:description" content="BI, automação, IA aplicada e engenharia de processos. Veja projetos e trajetória.">
+  <meta property="og:image" content="assets/img/antonio-banco.jpg">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-    <title>Portfólio | Antonio Inácio</title>
+<header class="top">
+  <div class="w top__in">
+    <a class="top__logo" href="#inicio" aria-label="Antonio Inácio — início"><img src="assets/img/logo.png" alt="Antonio Inácio" width="185" height="44"></a>
+    <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#stack">Stack</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#bonus">Fase bônus</a>
+      <a class="btn btn--dark" href="#contato">Vamos conversar</a>
+    </nav>
+  </div>
+</header>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/png">
-
-    <!-- Navegação e início -->
-    <link rel="stylesheet" href="assets/css/navigation.css" />
-    <!-- Sobre mim -->
-    <link rel="stylesheet" href="assets/css/about.css" />
-    <!-- Projetos -->
-    <link rel="stylesheet" href="assets/css/project.css" />
-    <!-- Experiência -->
-    <link rel="stylesheet" href="assets/css/experience.css" />
-    <!-- Habilidades -->
-    <link rel="stylesheet" href="assets/css/skills.css" />
-    <!-- footer -->
-    <link rel="stylesheet" href="assets/css/footer.css" />
-  </head>
-
-  <body onload="typeWriter(fName);">
+<main id="conteudo">
+  <section id="inicio" class="w hero">
     <div>
+      <div class="mono">// olá, mundo. eu sou o Antonio</div>
+      <h1>Transformo dados em decisão e planilha em <span class="hl">sistema</span>.</h1>
+      <p class="hero__lead">Engenheiro de Produção em Business Intelligence, automação de processos e IA aplicada a negócios. Gosto de construir algo que realmente faça diferença no dia a dia das pessoas e das empresas.</p>
+      <div class="hero__cta">
+        <a class="btn btn--blue" href="#projetos">Ver projetos →</a>
+        <a class="btn" href="#contato">Falar comigo</a>
+      </div>
+      <div class="term" aria-hidden="true">&gt; stay_simple --build<span class="cur">_</span></div>
+    </div>
+    <div class="hero__art">
+      <div class="hero__blob"></div>
+      <img class="hero__photo" src="assets/img/antonio-banco.jpg" alt="Antonio sentado em um banco, sorrindo" width="720" height="960" fetchpriority="high">
+      <span class="chip" style="top:60px;left:0">Python</span>
+      <span class="chip chip--pink" style="top:170px;right:-10px;animation-delay:-1s">IA aplicada</span>
+      <span class="chip chip--white" style="bottom:120px;left:-10px;animation-delay:-2s">BI</span>
+      <span class="chip" style="bottom:40px;right:0;animation-delay:-3s">Automação</span>
+    </div>
+  </section>
 
-      <!-- menu -->
-      <input
-        id="close-menu"
-        class="close-menu"
-        type="checkbox"
-        aria-label="close-menu"
-        role="button"
-      />
-      <label
-        class="close-menu-label"
-        for="close-menu"
-        title="close menu"
-      ></label>
-      <div class="barra">
-        <div class="menu-centro">
-          <div class="barra-conteiner centralizador">
-            <div class="logo esquerda">
-              <a href="index.html"
-                ><img src="assets/img/logoN4.png" alt="logo" width="180px"
-              /></a>
-            </div>
-            <nav class="direita">
-              <ul onclick="getElementById('close-menu').checked=false;">
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#sobre-mim">Sobre mim</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#experiencia">Experiência</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-              </ul>
-            </nav>
-          </div>
+  <div class="mq-wrap" aria-hidden="true">
+    <div class="mq">
+      <span>BUSINESS INTELLIGENCE ✦ AUTOMAÇÃO ✦ IA APLICADA ✦ ENGENHARIA DE PROCESSOS ✦ INTELIGÊNCIA COMERCIAL ✦ </span>
+      <span>BUSINESS INTELLIGENCE ✦ AUTOMAÇÃO ✦ IA APLICADA ✦ ENGENHARIA DE PROCESSOS ✦ INTELIGÊNCIA COMERCIAL ✦ </span>
+    </div>
+  </div>
+
+  <section id="sobre" class="w sec sobre">
+    <img class="sobre__photo rv" src="assets/img/antonio-terno.jpg" alt="Antonio de terno azul" width="640" height="800" loading="lazy">
+    <div class="rv">
+      <div class="mono">01 / sobre</div>
+      <h2 class="sec-title">Engenharia, negócios e tecnologia na mesma mesa.</h2>
+      <p class="lead">Sou engenheiro de produção e trabalho com inteligência comercial na Guaracamp. Minha mania é achar o gargalo, entender o número por trás dele e, quando dá, automatizar. Fiz MBA em Neurociência do Consumo e Marketing e, no caminho, aprendi a programar com a ajuda de IA.</p>
+      <div class="trio">
+        <div class="card"><h3>Engenharia</h3><p>Processos e gargalos.</p></div>
+        <div class="card"><h3>Negócios</h3><p>Operação e indicadores.</p></div>
+        <div class="card"><h3>Tecnologia</h3><p>Dados, IA e sistemas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos" class="sec band">
+    <div class="w">
+      <div class="mono">02 / projetos</div>
+      <h2 class="sec-title">Coisas que eu construí (e estou construindo).</h2>
+      <div class="grid3">
+        <article class="card proj rv">
+          <div class="mono">Guaracamp</div>
+          <h3>O sistema que aposentou as planilhas</h3>
+          <p>Centralizei a gestão de um setor inteiro. Roda no servidor da empresa, é alimentado direto pelo banco de dados e entrega relatórios em HTML e Excel.</p>
+          <ul class="tags"><li>Banco de dados</li><li>HTML</li><li>Excel</li></ul>
+        </article>
+        <article class="card card--pink proj rv">
+          <div class="mono">Stay Simple</div>
+          <h3>Bot de posts do LinkedIn</h3>
+          <p>Em Python: busca uma notícia, escreve o texto com Gemini, manda para aprovação no Telegram e publica pela API do LinkedIn.</p>
+          <ul class="tags"><li>Python</li><li>Gemini</li><li>Telegram</li></ul>
+        </article>
+        <article class="card card--yellow proj rv">
+          <div class="mono">MBA · TCC</div>
+          <h3>Premium Preference Paradox</h3>
+          <p>Por que consumidores de baixa renda escolhem marcas mais caras no varejo brasileiro? Neurociência e economia comportamental com dados reais.</p>
+          <ul class="tags"><li>Dados</li><li>Neurociência</li><li>Varejo</li></ul>
+        </article>
+        <article class="card proj rv">
+          <div class="mono">Explorer Lab · Rocketseat</div>
+          <h3>RocketLab — Rocketpay</h3>
+          <p>Formulário de cartão de crédito simulado, com máscara nos campos e atualização em tempo real via DOM.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vite</li></ul>
+          <a class="proj__link" href="https://github.com/Onitoan/RocketLab" target="_blank" rel="noopener">Ver no GitHub →</a>
+        </article>
+        <article class="card card--pink proj rv">
+          <div class="mono">Jogo no navegador</div>
+          <h3>antonioRun</h3>
+          <p>Pule com espaço ou toque para fugir da cachorra Pretinha e coletar moedas, com tempo, pontuação e ranking.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a class="proj__link" href="https://github.com/Onitoan/antonioRun" target="_blank" rel="noopener">Ver no GitHub →</a>
+        </article>
+        <article class="card card--yellow proj rv">
+          <div class="mono">Em breve</div>
+          <h3>Mais por vir</h3>
+          <p>Novos projetos públicos estão a caminho. Acompanhe os repositórios no GitHub.</p>
+          <a class="proj__link" href="https://github.com/Onitoan?tab=repositories" target="_blank" rel="noopener">Repositórios no GitHub →</a>
+        </article>
+      </div>
+      <div class="term proj-note">&gt; em construção: machine learning sobre dados de vendas<span class="cur">_</span></div>
+    </div>
+  </section>
+
+  <section id="stack" class="w sec">
+    <div class="mono">03 / stack</div>
+    <h2 class="sec-title">Ferramentas do dia a dia.</h2>
+    <ul class="skills rv">
+      <li>Python</li><li>Excel avançado</li><li>VBA</li><li>Business Intelligence</li><li>Dashboards</li>
+      <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Git &amp; GitHub</li><li>Microsoft 365</li><li>IA &amp; Cursor</li>
+    </ul>
+  </section>
+
+  <section id="trajetoria" class="w sec" style="padding-top:0">
+    <div class="mono">04 / trajetória</div>
+    <h2 class="sec-title">Fases já concluídas.</h2>
+    <div class="timeline">
+      <div class="card card--flat tl rv"><span class="mono">mai/2023 → hoje</span><div><h3>Analista Comercial, Guaracamp</h3><p>Pleno desde out/2024. Indicadores, sell-out, gestão de clientes e vendedores, automação e participação na primeira operação de exportação da empresa.</p></div></div>
+      <div class="card card--flat tl rv"><span class="mono">jan/2022 → mai/2023</span><div><h3>Analista de BI, Locadora Grillo Ribeiro</h3><p>Primeira imersão em dados e dashboards.</p></div></div>
+      <div class="card card--flat tl rv"><span class="mono">formação</span><div><h3>Eng. de Produção · MBA PUC-RS · Full Stack Rocketseat</h3><p>Candido Mendes (2017), MBA em Neurociência do Consumo e Marketing (2026) e curso de JavaScript e HTML5.</p></div></div>
+    </div>
+  </section>
+
+  <section id="bonus" class="sec bonus">
+    <div class="w">
+      <div class="mono">05 / fase bônus</div>
+      <h2 class="sec-title">Fora do expediente também tem personalidade.</h2>
+      <div class="bonus__grid">
+        <img class="bonus__photo rv" src="assets/img/antonio-boia.jpg" alt="Antonio em uma boia de unicórnio na piscina, com o polegar para cima" width="640" height="800" loading="lazy">
+        <div class="bonus__cards">
+          <div class="card card--ink rv"><h3>Piloto de drone</h3><p>DJI Neo 2, óculos N3 e controle de movimento.</p></div>
+          <div class="card card--ink rv"><h3>Brutos Race</h3><p>8 km, 49 obstáculos. Missão cumprida.</p></div>
+          <div class="card card--ink rv"><h3>Vibe coding</h3><p>Ideia vira sistema, mesmo aprendendo a ferramenta no caminho.</p></div>
+          <div class="card card--ink rv"><h3>Modo offline</h3><p>Boia de unicórnio ativada.</p></div>
         </div>
       </div>
-      <!-- menu -->
-
-      <!-- primeira tela -->
-      <section id="inicio">
-        <div class="altura-ajuste">
-          <div class="inicio centralizador">
-            <div class="ajustador organizador">
-              <div class="apresentacao">
-                <p class="descricao">
-                  Oi, eu sou <br />
-                  <span style="display: inline" class="meu-nome"
-                    >Antonio Inácio.</span
-                  >
-                  <br />
-                  Tecnologia, dados e desenvolvimento de soluções empresariais.
-                </p>
-                <p class="hero-frase">
-                  “Entender o problema é o começo. Construir a solução é o que me move.”
-                </p>
-                <p class="hero-tag">Stay Simple</p>
-                <div class="hero-acoes">
-                  <div class="linkedin">
-                    <a
-                      href="https://www.linkedin.com/in/antonio-inacio-037045177/"
-                      target="_blank"
-                      class="link"
-                      >Linkedin</a
-                    >
-                  </div>
-                  <a
-                    href="https://github.com/Onitoan"
-                    target="_blank"
-                    class="cta-secundario"
-                    >GitHub</a
-                  >
-                  <a href="#projetos" class="cta-secundario">Ver projetos</a>
-                </div>
-              </div>
-              <div class="desenho">
-                <img
-                  class="desenho2"
-                  src="assets/img/heroEu.png"
-                  alt="Eu-em-desenho"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- primeira tela -->
-
-      <!-- sobre mim -->
-      <section id="sobre-mim">
-        <div class="centralizador">
-          <div class="ajustador-2">
-            <div class="avatar">
-              <img
-                class="desenho-bg"
-                src="assets/img/avatar.png"
-                alt="avatar"
-              />
-              <div class="circulo-conteiner">
-                <img
-                  class="circulo css"
-                  src="assets/img/css-circle.png"
-                  alt="css"
-                />
-                <img
-                  class="circulo html"
-                  src="assets/img/html-circle.png"
-                  alt="css"
-                />
-                <img
-                  class="circulo js"
-                  src="assets/img/js-circle.png"
-                  alt="js"
-                />
-              </div>
-            </div>
-            <div class="sobre-mim">
-              <h2>Sobre mim</h2>
-              <br />
-              <p>
-                Sou uma pessoa movida pela curiosidade, pelo aprendizado constante e pela vontade de entender como as coisas funcionam. Gosto de observar situações, identificar problemas, questionar processos e encontrar maneiras mais inteligentes de fazer as coisas acontecerem.
-              </p>
-              <br />
-              <p>
-                Sou formado em Engenharia de Produção desde 2017, com formação complementar em Neurociência do Consumo e Marketing pela PUC-RS. Minha trajetória passou pela engenharia, com passagem pela Michelin, por BI em uma empresa do segmento de locação, e hoje atuo como Analista Comercial Pleno na Guaracamp, com participação próxima à Gerência Geral Comercial.
-              </p>
-              <br />
-              <p>
-                Gosto de colocar a mão na massa: não apenas identifico oportunidades de melhoria, construo a solução, testo, ajusto e vejo aquilo funcionando na prática. Já desenvolvi sistemas internos que substituíram planilhas desconectadas por ferramentas centralizadas, com dashboards, relatórios e integração a bases de dados corporativas.
-              </p>
-              <br />
-              <p>
-                Não acredito em tecnologia pela tecnologia. Acredito em tecnologia que simplifica, conecta, organiza e gera resultados.
-              </p>
-              <br />
-              <p id="strong"><strong>Entender o problema é o começo. Construir a solução é o que me move.</strong></p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- sobre mim -->
-
-      <!-- Projetos -->
-      <section id="projetos">
-        <div class="centralizador projetos">
-          <h2 class="project">Projetos</h2>
-          <div class="projetos-itens">
-            <article class="pro pro-projeto">
-              <div class="pro-conteudo">
-                <h3>RocketLab — Rocketpay</h3>
-                <p>Formulário de cartão de crédito simulado, com máscara nos campos e atualização em tempo real via DOM. Explorer Lab #01, da Rocketseat.</p>
-                <ul class="pro-tags">
-                  <li>HTML</li>
-                  <li>CSS</li>
-                  <li>JavaScript</li>
-                  <li>Vite</li>
-                  <li>iMask</li>
-                </ul>
-                <a href="https://github.com/Onitoan/RocketLab" target="_blank">Ver no GitHub</a>
-              </div>
-            </article>
-            <article class="pro pro-projeto">
-              <div class="pro-conteudo">
-                <h3>antonioRun</h3>
-                <p>Jogo de corrida no navegador: pule com espaço ou toque para fugir da cachorra Pretinha e coletar moedas, com tempo, pontuação e ranking.</p>
-                <ul class="pro-tags">
-                  <li>HTML</li>
-                  <li>CSS</li>
-                  <li>JavaScript</li>
-                </ul>
-                <a href="https://github.com/Onitoan/antonioRun" target="_blank">Ver no GitHub</a>
-              </div>
-            </article>
-            <div class="pro">
-              <div class="breve"><p>EM BREVE</p></div>
-            </div>
-            <div class="pro escondido">
-              <div class="breve"><p>EM BREVE</p></div>
-            </div>
-            <div class="pro escondido">
-              <div class="breve"><p>EM BREVE</p></div>
-            </div>
-            <div class="pro escondido">
-              <div class="breve"><p>EM BREVE</p></div>
-            </div>
-          </div>
-          
-          
-          <div class="github-link">
-
-            <button>Ver mais</button>
-            
-            <a
-              href="https://github.com/Onitoan?tab=repositories"
-              target="_blank"
-              >Repositórios no github</a
-            >
-          </div>
-        </div>
-      </section>
-      <!-- Projetos -->
-
-      <!-- Experiência -->
-      <section id="experiencia">
-        <div class="centralizador experiencia-pd">
-          <h2 class="project">Experiência</h2>
-          <div class="experiencia-itens">
-            <article class="experiencia-item">
-              <h3>Michelin</h3>
-              <p>Engenharia — processos industriais, melhoria contínua e gestão.</p>
-            </article>
-            <article class="experiencia-item">
-              <h3>Empresa do segmento de locação</h3>
-              <p>Business Intelligence — dados, indicadores e inteligência de negócios.</p>
-            </article>
-            <article class="experiencia-item experiencia-atual">
-              <h3>Guaracamp — Analista Comercial Pleno</h3>
-              <p>Atuação próxima à Gerência Geral Comercial, com desenvolvimento de soluções e ferramentas para o time comercial.</p>
-              <span class="experiencia-tag">Atual</span>
-            </article>
-          </div>
-        </div>
-      </section>
-      <!-- Experiência -->
-
-      <!-- Habilidades -->
-      <section id="habilidades">
-        <div class="centralizador">
-          <div class="habilidades-pd">
-            <h2 class="project">Habilidades</h2>
-            <div class="skills-descricao">
-              <div class="conteiner-skills">
-                <div class="skill-box skill1 html-skill" tabindex="0" aria-label="HTML — descrição da habilidade">
-                  <img
-                    class="icones-habilidades"
-                    src="assets/img/html.svg"
-                    alt="html-icon"
-                  />
-                </div>
-                <div class="skill-box skill2 css-skill" tabindex="0" aria-label="CSS — descrição da habilidade">
-                  <img
-                    class="icones-habilidades"
-                    src="assets/img/css.svg"
-                    alt="css-icon"
-                  />
-                </div>
-                <div class="skill-box skill3 js-skill" tabindex="0" aria-label="JavaScript — descrição da habilidade">
-                  <img
-                    class="icones-habilidades"
-                    src="assets/img/js.svg"
-                    alt="js-icon"
-                  />
-                </div>
-
-                <div class="skill-box skill4 react-skill" tabindex="0" aria-label="ReactJS — descrição da habilidade">
-                  <img
-                    class="icones-habilidades"
-                    src="assets/img/react.svg"
-                    alt="react-icon"
-                  />
-                </div>
-                <div class="skill-box skill5 git-skill" tabindex="0" aria-label="Git — descrição da habilidade">
-                  <img
-                    class="icones-habilidades"
-                    src="assets/img/git.svg"
-                    alt="git-icon"
-                  />
-                </div>
-                <div class="skill-box skill6 github-skill" tabindex="0" aria-label="GitHub — descrição da habilidade">
-                  <img
-                    class="icones-habilidades"
-                    src="assets/img/github.svg"
-                    alt="github-icon"
-                  />
-                </div>
-                <div class="skill-box skill7 python-skill" tabindex="0" aria-label="Python — descrição da habilidade">
-                  <span class="skill-text">Py</span>
-                </div>
-              </div>
-              <div class="conteiner-descricao">
-                <p class="texto-descricao">
-                  Passe o mouse por cima de alguma habilidade para ler a
-                  descrição 
-                </p>
-              </div>
-            </div>
-            <p class="skills-extras">
-              Também: Excel avançado e VBA, inteligência artificial e programação assistida por IA (Cursor), Business Intelligence, dashboards e Microsoft 365.
-            </p>
-          </div>
-        </div>
-      </section>
-      <!-- Habilidades -->
-
-      <!-- footer -->
-      <footer class="footer">
-        <div class="footer-conteiner">
-          <div class="footer-marca">
-            <strong>Antonio Inácio</strong>
-            <p>Tecnologia, dados e desenvolvimento de soluções empresariais.</p>
-            <p class="footer-conceito">Stay Simple</p>
-          </div>
-          <div class="contato-creditos">
-            E-mail para contato: aib.junior@hotmail.com <br />
-            WhatsApp: 55+ 21 9 9234 3401 <br />
-            Feito por Antonio Inácio <br />
-          </div>
-          <div class="icons">
-            <div class="links links1">
-              <a href="https://github.com/Onitoan" target="_blank">
-                <img
-                  class="transparente"
-                  src="assets/img/githubff.svg"
-                  alt="github-icon"
-                />
-              </a>
-            </div>
-            <div class="links links2">
-              <a
-                href="https://www.linkedin.com/in/antonio-inacio-037045177/"
-                target="_blank"
-              >
-                <img
-                  class="transparente"
-                  src="assets/img/linkedinff.svg"
-                  alt="github-icon"
-                />
-              </a>
-            </div>
-          </div>
-        </div>
-      </footer>
-      <!-- footer -->
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
-    <script src="assets/js/scroll.js"></script>
-    <script src="assets/js/writing.js"></script>
-    <script src="assets/js/skills.js"></script>
-    <script src="assets/js/motion.js"></script>
-  </body>
+  </section>
+
+  <section id="contato" class="w sec contato">
+    <div class="mono">06 / contato</div>
+    <h2>Tem um problema chato? Eu gosto de problema chato.</h2>
+    <p class="lead">Aberto a conversas sobre dados, automação, IA aplicada e novas oportunidades.</p>
+    <div class="contato__cta">
+      <a class="btn btn--blue" href="mailto:aib.junior@hotmail.com">aib.junior@hotmail.com</a>
+      <a class="btn" href="https://wa.me/5521992343401" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="https://www.linkedin.com/in/antonioinaciob" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Onitoan" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">© <span id="ano">2026</span> Antonio Inácio · Stay Simple</footer>
+<button id="topo" type="button" aria-label="Voltar ao topo">↑</button>
+<script src="assets/js/site.js" defer></script>
+</body>
 </html>
