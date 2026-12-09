@@ -61,6 +61,5 @@
     document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('is-in'); });
   }
 
-  var y = document.getElementById('ano');
-  if (y) y.textContent = new Date().getFullYear();
+  // ano inicial mantido estático no HTML (© 2022)
 })();
