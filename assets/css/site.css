@@ -289,13 +289,13 @@ p{margin:0}
   .skills li{padding:9px 15px;font-size:14px}
 
   /* ----- trajetória: linha do tempo vertical com pontos pulsando ----- */
-  .timeline{padding-left:36px;gap:18px}
-  .timeline::before,.timeline::after{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:4px;border-radius:4px}
+  .timeline{padding-left:36px;gap:18px;isolation:isolate}
+  .timeline::before,.timeline::after{content:"";position:absolute;left:7px;top:35px;bottom:52px;width:4px;border-radius:4px;z-index:-1}
   .timeline::before{background:rgba(18,20,31,.14)}
-  .timeline::after{background:linear-gradient(var(--blue),var(--pink),var(--yellow));transform:scaleY(0);transform-origin:top;transition:transform 1.6s cubic-bezier(.3,.7,.2,1) .2s}
+  .timeline::after{background:linear-gradient(var(--blue),var(--pink),var(--yellow));transform:scaleY(0);transform-origin:top;transition:transform 1.1s cubic-bezier(.3,.7,.2,1) .15s}
   .timeline.is-in::after{transform:scaleY(1)}
-  .tl{grid-template-columns:1fr;gap:8px;padding:20px;position:relative;box-shadow:4px 4px 0 var(--ink)}
-  .tl::before{content:"";position:absolute;left:-36px;top:26px;width:18px;height:18px;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);z-index:1;animation:pulse-dot 1.9s ease-out infinite}
+  .tl{grid-template-columns:1fr;gap:8px;padding:20px;position:relative;z-index:2;box-shadow:4px 4px 0 var(--ink)}
+  .tl::before{content:"";position:absolute;left:-36px;top:26px;width:18px;height:18px;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);z-index:3;animation:pulse-dot 1.9s ease-out infinite}
   .tl:nth-child(2)::before{animation-delay:.5s}
   .tl:nth-child(3)::before{animation-delay:1s}
   .tl--now::before{background:var(--green)}
