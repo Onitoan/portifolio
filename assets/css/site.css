@@ -125,6 +125,9 @@ p{margin:0}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .tags li{font-family:'JetBrains Mono',monospace;font-size:12px;border:2px solid var(--ink);border-radius:999px;padding:4px 12px;background:var(--bg)}
 .proj__link{margin-top:auto;padding-top:22px;font-weight:500;color:var(--blue)}
+.proj__links{margin-top:auto;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.proj__links .proj__link{margin-top:0;padding-top:0}
+.proj__link--play{padding:6px 14px !important;border:2px solid var(--ink);border-radius:999px;background:var(--yellow);color:var(--ink)}
 .proj-note{margin-top:32px}
 
 /* carrossel: só aparece o controle no celular */
@@ -280,6 +283,9 @@ p{margin:0}
   .snap-dots button::after{content:"";position:absolute;inset:-17px -8px}
   .snap-dots button.is-on{width:28px;background:var(--ink)}
   .proj__link{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:20px;padding:0 18px;border:2px solid var(--ink);border-radius:999px;background:var(--bg);color:var(--ink);text-align:center}
+  .proj__links{flex-direction:column;align-items:stretch;gap:10px;padding-top:20px}
+  .proj__links .proj__link{margin-top:0}
+  .proj__link--play{background:var(--yellow)}
   .proj{min-height:100%}
   .proj p{font-size:15.5px}
   .band .proj-note{margin-top:20px}
